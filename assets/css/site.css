@@ -34,3 +34,23 @@
 @media(max-width:900px){.wrap{width:min(var(--max),calc(100% - 48px))}.site-header{padding-inline:24px}.hero-dots{right:24px}.hero-index{right:24px}}
 @media(max-width:640px){.wrap{width:calc(100% - 40px)}.hero-home{min-height:690px}.hero-dots{right:20px;bottom:26px}.hero-index{right:20px;bottom:49px}.credibility-section{padding:65px 0 52px}.credibility-block{gap:20px}.partner-wordmarks,.customer-wordmarks{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.wordmark-card{min-height:78px}.customer-block{margin-top:52px;padding-top:52px}.brand img{width:46px;height:46px}}
 @media(prefers-reduced-motion:reduce){.hero-image{transition:none}}
+
+/* Final desktop alignment pass: broad, centred canvas */
+:root{--max:1680px}
+.wrap{width:min(var(--max),calc(100% - 80px));margin-left:auto;margin-right:auto}
+.site-header{padding-left:max(40px,calc((100vw - var(--max))/2));padding-right:max(40px,calc((100vw - var(--max))/2))}
+.hero-content{width:min(var(--max),calc(100% - 80px));margin-inline:auto}
+.section-head{width:100%}
+.credibility-section .credibility-block{width:min(var(--max),calc(100% - 80px));margin-inline:auto}
+.credibility-section .credibility-note{width:min(var(--max),calc(100% - 80px));margin-left:auto;margin-right:auto}
+.wordmark-card{min-width:0}
+.brand img{width:58px;height:58px;object-fit:contain}
+.site-footer .brand img{width:58px;height:58px;object-fit:contain}
+@media(max-width:900px){
+ .wrap,.hero-content,.credibility-section .credibility-block,.credibility-section .credibility-note{width:calc(100% - 48px)}
+ .site-header{padding-left:24px;padding-right:24px}
+}
+@media(max-width:640px){
+ .wrap,.hero-content,.credibility-section .credibility-block,.credibility-section .credibility-note{width:calc(100% - 40px)}
+ .brand img,.site-footer .brand img{width:48px;height:48px}
+}
