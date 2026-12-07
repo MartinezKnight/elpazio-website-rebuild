@@ -23,6 +23,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Expand optimized Elpazio media package
+        run: |
+          if [ -f "ELPAZIO_Optimized_Media_Package.zip" ]; then
+            unzip -o "ELPAZIO_Optimized_Media_Package.zip" -d .
+          fi
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
