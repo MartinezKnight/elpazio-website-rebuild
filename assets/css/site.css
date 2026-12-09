@@ -190,3 +190,12 @@
 .customer-wordmarks .wordmark-card:nth-child(3) img{max-width:135px;max-height:62px}
 .customer-wordmarks .wordmark-card:nth-child(4) img{max-width:150px;max-height:65px}
 @media(max-width:760px){.wordmark-card{min-height:76px;padding:14px}.partner-wordmarks .logo-yeastar img,.partner-wordmarks .logo-tigertms img{max-width:145px}}
+
+/* Brand wordmarks and logos */
+.partner-wordmarks .logo-mitel img{max-width:150px}
+.logo-kaba{flex-direction:column}
+.kaba-mark{font-family:Arial,sans-serif;font-weight:800;font-size:28px;letter-spacing:.08em;color:#242424;line-height:1}
+.kaba-mark small{display:block;font-size:7px;letter-spacing:.13em;text-align:center;margin-top:5px}
+.quadriga-mark{font-family:Arial,sans-serif;font-weight:600;font-size:27px;letter-spacing:-.04em;color:#243b67}
+.bittel-mark{font-family:Arial,sans-serif;font-size:31px;font-weight:700;font-style:italic;letter-spacing:-.07em;color:#26275b}
+.optronics-mark{font-family:Arial,sans-serif;font-size:18px;font-weight:800;letter-spacing:.06em;color:#242424;border:0;box-shadow:none;padding:0}
