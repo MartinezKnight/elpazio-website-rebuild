@@ -162,3 +162,11 @@
 .image-lock{background-image:url("https://img.archiexpo.com/images_ae/photo-mg/190940-17774672.jpg")!important;background-position:center 42%!important}
 .image-cctv{background-image:url("https://voltmaster.kz/assets/images/products/60573/e3ea7d76-de74-11ed-81b9-1866da676997-8dcb01f9-de8e-11ed-81b9-1866da676997.jpeg")!important;background-position:center!important}
 .image-phone{background-image:url("https://www.teledex.com/uploads/4/7/0/7/47077835/published/diamond-series.jpg?1485546756=")!important;background-position:center!important}
+
+/* Hospitality reception and real brand marks */
+.image-hospitality{background-image:url("https://ghvgroup.com/img/hosp/h4.jpg")!important;background-position:center 52%!important;background-size:cover!important}
+.wordmark-card{display:flex;align-items:center;justify-content:center;gap:12px;min-height:82px;padding:18px;background:#fff;border:1px solid #e8e5e0;border-radius:8px}
+.wordmark-card img{width:auto;height:auto;max-width:145px;max-height:42px;object-fit:contain}
+.wordmark-card span{font-size:15px;font-weight:700;letter-spacing:-.02em;color:#262626}
+.customer-wordmarks .wordmark-card img{max-width:155px;max-height:48px}
+.hero-image{background-image:url("https://ghvgroup.com/img/hosp/h4.jpg");background-size:cover;background-position:center 52%}
